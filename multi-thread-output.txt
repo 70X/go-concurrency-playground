@@ -1,0 +1,275 @@
+🎯 Running all demos...
+
+▶️  Running downloader demo:
+----------------------------------------
+🚀 Starting download: video.mp4
+🚀 Starting download: report.pdf
+🚀 Starting download: archive.zip
+🚀 Starting download: photo.png
+video.mp4: downloading chunk 1/5
+archive.zip: downloading chunk 1/5
+report.pdf: downloading chunk 1/5
+photo.png: downloading chunk 1/8
+🚀 Starting download: music.mp3
+music.mp3: downloading chunk 1/9
+photo.png: downloading chunk 2/8
+video.mp4: downloading chunk 2/5
+report.pdf: downloading chunk 2/5
+archive.zip: downloading chunk 2/5
+music.mp3: downloading chunk 2/9
+photo.png: downloading chunk 3/8
+video.mp4: downloading chunk 3/5
+report.pdf: downloading chunk 3/5
+music.mp3: downloading chunk 3/9
+archive.zip: downloading chunk 3/5
+video.mp4: downloading chunk 4/5
+photo.png: downloading chunk 4/8
+report.pdf: downloading chunk 4/5
+archive.zip: downloading chunk 4/5
+music.mp3: downloading chunk 4/9
+photo.png: downloading chunk 5/8
+video.mp4: downloading chunk 5/5
+report.pdf: downloading chunk 5/5
+music.mp3: downloading chunk 5/9
+photo.png: downloading chunk 6/8
+archive.zip: downloading chunk 5/5
+🏁 Finished downloading: video.mp4
+🏁 Finished downloading: report.pdf
+music.mp3: downloading chunk 6/9
+photo.png: downloading chunk 7/8
+🏁 Finished downloading: archive.zip
+photo.png: downloading chunk 8/8
+music.mp3: downloading chunk 7/9
+music.mp3: downloading chunk 8/9
+🏁 Finished downloading: photo.png
+music.mp3: downloading chunk 9/9
+🏁 Finished downloading: music.mp3
+
+
+▶️  Running cancel demo:
+----------------------------------------
+Goroutine 2 working...
+Goroutine 1 working...
+Goroutine 3 working...
+Goroutine 3 working...
+Goroutine 2 working...
+Goroutine 1 working...
+Goroutine 2 working...
+Goroutine 1 working...
+Goroutine 3 working...
+Goroutine 1 working...
+Goroutine 2 working...
+Goroutine 3 working...
+Goroutine 2 stopped
+Goroutine 1 stopped
+Goroutine 3 stopped
+All goroutines stopped
+
+
+▶️  Running cancel-ctx demo:
+----------------------------------------
+Goroutine 1 working...
+Goroutine 3 working...
+Goroutine 2 working...
+Goroutine 1 working...
+Goroutine 3 working...
+Goroutine 2 working...
+Goroutine 3 working...
+Goroutine 1 working...
+Goroutine 2 working...
+Goroutine 2 working...
+Goroutine 1 working...
+Goroutine 3 working...
+Goroutine 1 stopped
+Goroutine 3 stopped
+Goroutine 2 stopped
+All goroutines stopped
+
+
+▶️  Running multi-thread demo:
+----------------------------------------
+CPU cores: 10
+
+Workers | Concurrent | Parallel 
+------------------------------------------------------
+      1 |    365.726917ms |      367.803167ms
+      2 |    733.973375ms |      376.902959ms
+      3 |    1.107346958s |       384.81275ms
+      4 |    1.489782083s |      383.096167ms
+      5 |       1.859899s |      387.082917ms
+      6 |    2.201557167s |      384.668792ms
+      7 |    2.580451291s |       390.57825ms
+      8 |    2.941323792s |      450.389125ms
+      9 |    3.300214959s |      436.830417ms
+     10 |    3.682125084s |      502.641333ms
+     11 |    4.051178625s |      526.774041ms
+     12 |    4.464812541s |      640.060834ms
+     13 |    4.770768542s |      619.659208ms
+     14 |    5.178686167s |      744.394875ms
+     15 |    5.500016917s |         754.079ms
+     16 |    5.833434916s |      840.400542ms
+     17 |    6.189437625s |        802.3655ms
+     18 |    6.624667709s |      820.661083ms
+     19 |    6.969307334s |      873.897042ms
+     20 |    7.301940917s |      1.007350833s
+
+ASCII Plot (runtime vs workers)
+ 1 workers |   0.37s | ##
+ 2 workers |   0.73s | #####
+ 3 workers |   1.11s | #######
+ 4 workers |   1.49s | ##########
+ 5 workers |   1.86s | ############
+ 6 workers |   2.20s | ###############
+ 7 workers |   2.58s | #################
+ 8 workers |   2.94s | ####################
+ 9 workers |   3.30s | ######################
+10 workers |   3.68s | #########################
+11 workers |   4.05s | ###########################
+12 workers |   4.46s | ##############################
+13 workers |   4.77s | ################################
+14 workers |   5.18s | ###################################
+15 workers |   5.50s | #####################################
+16 workers |   5.83s | #######################################
+17 workers |   6.19s | ##########################################
+18 workers |   6.62s | #############################################
+19 workers |   6.97s | ###############################################
+20 workers |   7.30s | ##################################################
+
+ASCII Plot (runtime vs workers)
+ 1 workers |   0.37s | ##################
+ 2 workers |   0.38s | ##################
+ 3 workers |   0.38s | ###################
+ 4 workers |   0.38s | ###################
+ 5 workers |   0.39s | ###################
+ 6 workers |   0.38s | ###################
+ 7 workers |   0.39s | ###################
+ 8 workers |   0.45s | ######################
+ 9 workers |   0.44s | #####################
+10 workers |   0.50s | ########################
+11 workers |   0.53s | ##########################
+12 workers |   0.64s | ###############################
+13 workers |   0.62s | ##############################
+14 workers |   0.74s | ####################################
+15 workers |   0.75s | #####################################
+16 workers |   0.84s | #########################################
+17 workers |   0.80s | #######################################
+18 workers |   0.82s | ########################################
+19 workers |   0.87s | ###########################################
+20 workers |   1.01s | ##################################################
+
+
+▶️  Running race demo:
+----------------------------------------
+🏁 Run Bot Race
+Starting 🤖 RealBot
+🤖 RealBot: step 1
+Starting 💜 LoveBot
+💜 LoveBot: step 1
+Starting 🍻 DrunkBot
+Starting 👾 VirusBot
+Starting 🍕 PizzaBot
+🍻 DrunkBot: step 1
+👾 VirusBot: step 1
+🍕 PizzaBot: step 1
+🤖 RealBot: step 2
+🍕 PizzaBot: step 2
+💜 LoveBot: step 2
+💨 💜 LoveBot is pushing forward!
+💜 LoveBot: step 3
+💨 💜 LoveBot is pushing forward!
+👾 VirusBot: step 2
+🍕 PizzaBot: step 3
+💜 LoveBot: step 4
+🤖 RealBot: step 3
+🤖 RealBot: step 4
+🍻 DrunkBot: step 2
+🍻 DrunkBot: step 3
+💨 🍻 DrunkBot is pushing forward!
+👾 VirusBot: step 3
+🍕 PizzaBot: step 4
+💜 LoveBot: step 5
+🍕 PizzaBot: step 5
+🍻 DrunkBot: step 4
+💜 LoveBot: step 6
+🤖 RealBot: step 5
+🍕 PizzaBot: step 6
+🤖 RealBot: step 6
+👾 VirusBot: step 4
+🍕 PizzaBot: step 7
+💨 🍕 PizzaBot is pushing forward!
+💜 LoveBot: step 7
+🍻 DrunkBot: step 5
+🍻 DrunkBot: step 6
+🤖 RealBot: step 7
+💨 🤖 RealBot is pushing forward!
+👾 VirusBot: step 5
+🤖 RealBot: step 8
+💨 🤖 RealBot is pushing forward!
+💜 LoveBot: step 8
+💨 💜 LoveBot is pushing forward!
+🍕 PizzaBot: step 8
+👾 VirusBot: step 6
+💨 👾 VirusBot is pushing forward!
+🍕 PizzaBot: step 9
+🍻 DrunkBot: step 7
+🤖 RealBot: step 9
+💜 LoveBot: step 9
+🍕 PizzaBot: step 10
+💨 🍕 PizzaBot is pushing forward!
+👾 VirusBot: step 7
+💨 👾 VirusBot is pushing forward!
+🍻 DrunkBot: step 8
+🍕 PizzaBot: step 11
+🍕 PizzaBot: step 12
+🤖 RealBot: step 10
+💨 🍕 PizzaBot is pushing forward!
+💜 LoveBot: step 10
+🍻 DrunkBot: step 9
+💜 LoveBot: step 11
+👾 VirusBot: step 8
+💨 👾 VirusBot is pushing forward!
+💜 LoveBot: step 12
+💜 LoveBot: step 13
+🍕 PizzaBot: step 13
+💜 LoveBot: step 14
+🍻 DrunkBot: step 10
+🍻 DrunkBot: step 11
+🤖 RealBot: step 11
+🤖 RealBot: step 12
+🍻 DrunkBot: step 12
+💨 🍻 DrunkBot is pushing forward!
+🤖 RealBot: step 13
+🍻 DrunkBot: step 13
+🤖 RealBot: step 14
+
+🏆 Final Ranking:
+1. 👾 VirusBot
+2. 🍕 PizzaBot
+3. 💜 LoveBot
+4. 🍻 DrunkBot
+5. 🤖 RealBot
+
+
+▶️  Running race-wg demo:
+----------------------------------------
+🎉 Starting race with 5 bots
+
+🚀 🤖 RealBot joined the race!
+🚀 💜 LoveBot joined the race!
+🚀 👾 VirusBot joined the race!
+🚀 🍕 PizzaBot joined the race!
+🚀 🍻 DrunkBot joined the race!
+🏁 🤖 RealBot crossed the finish line!
+🏁 💜 LoveBot crossed the finish line!
+🏁 👾 VirusBot crossed the finish line!
+🏁 🍕 PizzaBot crossed the finish line!
+🏁 🍻 DrunkBot crossed the finish line!
+
+🏆 Final Ranking:
+🥇 1. 🤖 RealBot
+🥈 2. 💜 LoveBot
+🥉 3. 👾 VirusBot
+ 4. 🍕 PizzaBot
+ 5. 🍻 DrunkBot
+
+✅ All demos completed
